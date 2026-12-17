@@ -12,7 +12,9 @@ In **Add-on Modules → Install Module**, paste this address into **Manifest URL
 https://github.com/edakanari/brass-ladle-releases/releases/latest/download/module.json
 ```
 
-This playtest build targets Foundry VTT 14.370 and D&D 5e 6.1 or later on v14. Enable **The Brass Ladle** in your test world. Type `/ladle` in chat or press **Alt + Shift + L**.
+This playtest build targets Foundry VTT 14.370 and D&D 5e 6.1 or later on v14. In the world, open **Game Settings → Manage Modules**, tick **The Brass Ladle · Extended** and save. After the reload, click **Brass Ladle** near the top left to open the controls.
+
+Everyone gets the button when they join. Closing the HUD brings the button back. The ladle icon folds the bottom bar down to the same label. **Alt + Shift + L** and `/ladle` are optional shortcuts.
 
 ## Give the party a front row
 
