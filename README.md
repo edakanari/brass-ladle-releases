@@ -16,6 +16,13 @@ This playtest build targets Foundry VTT 14.370 and D&D 5e 6.1 or later on v14. I
 
 Everyone gets the button when they join. Closing the HUD brings the button back. The ladle icon folds the bottom bar down to the same label. **Alt + Shift + L** and `/ladle` are optional shortcuts.
 
+## At the table
+
+Follow the gold button to register, sign or take the next action. **Menu** holds the rest of the controls. For the full desk choose **Menu → Full board**, then **Back to HUD** to return.
+
+- GMs can open **Set terms** after the first registration. Expand **Encounter settings** for optional rules. **Criticals** covers all six critical hits and fumbles. Choose **Menu → Settle bout** to award the party.
+- Players can **Cheer** from the front row, use **My bout** in the pit and **Score** when a stumble is open. Choose **Menu → Crowd & votes** to nominate a star.
+
 ## Give the party a front row
 
 Create a gridless scene with token vision off. Choose the included image for the background.
@@ -24,14 +31,14 @@ Create a gridless scene with token vision off. Choose the included image for the
 modules/brass-ladle/assets/Brass-Ladle-Landing.webp
 ```
 
-You can also [download the landing artwork](./Brass-Ladle-Landing.webp) separately. Link your own restaurant and arena scenes in **Game night → Link scenes**. No battle maps, actor data or compendiums are included.
+You can also [download the landing artwork](./Brass-Ladle-Landing.webp) separately. Link your own restaurant and arena scenes in **Menu → Scenes & checks → Link scenes** during registration. No battle maps, actor data or compendiums are included.
 
 ## Playtest notes
 
 - All players sign before the arena is revealed. Sending one fighter still draws opponents for the full registered party.
 - The GM enters each award and chooses **Confirm & reveal**. The draft stays on the GM’s device. Keep secrets out of shared world settings.
 - If every entrant has been extracted during a finale, choose **Defeat**. The GM can still select a win in this version.
-- Review the provisional level 13 budget before using it. Show the house offer before the final vote. Check **More → House & sponsors** for new requests.
+- Review the provisional level 13 budget before using it. Show the house offer before the final vote. Check **Menu → House & sponsors** for new requests.
 - Test round and critical listeners in your own world before using them in a live game. Resolve changes to HP and character sheets manually.
 
 [Release downloads](https://github.com/edakanari/brass-ladle-releases/releases) · [Module manifest](./module.json)
