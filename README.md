@@ -23,6 +23,17 @@ Follow the gold button to register, sign or take the next action. **Menu** holds
 - GMs can open **Set terms** after the first registration. Expand **Encounter settings** for optional rules. **Criticals** covers all six critical hits and fumbles. Choose **Menu → Settle bout** to award the party.
 - Players can **Cheer** from the front row, use **My bout** in the pit and **Score** when a stumble is open. Choose **Menu → Crowd & votes** to nominate a star.
 
+## GM controls
+
+**Menu → Setup** stays beside **Full board**. Link scenes, check monsters, rehearse the world or open the restaurant here. **More tools** holds the seating plan, announcements and reference books.
+
+**Full board** shows one task at a time. Choose a section on the left, or use the **Section** list in compact view. Registration starts on **Champions**. Choose **Set terms** when the roster is ready.
+
+- **This round** shows the encounter, fighters and critical rolls. **Judge action** replaces **Next round** while a cheer awaits a ruling.
+- **Opponents & scene** holds scene activation, opponent preparation, fighters and tactics. **Front row** holds the crowd vote controls and Favour adjustments.
+- **Settle bout** opens the result choices. Enter the award and confirm before sharing it with players. **Ledger** keeps the activity log and bout history.
+- **Announcements** holds Tobin’s lines, the seating plan and sound cues. **Back to HUD** returns you to the bottom bar.
+
 ## Give the party a front row
 
 Create a gridless scene with token vision off. Choose the included image for the background.
@@ -31,7 +42,7 @@ Create a gridless scene with token vision off. Choose the included image for the
 modules/brass-ladle/assets/Brass-Ladle-Landing.webp
 ```
 
-You can also [download the landing artwork](./Brass-Ladle-Landing.webp) separately. Link your own restaurant and arena scenes in **Menu → Scenes & checks → Link scenes** during registration. No battle maps, actor data or compendiums are included.
+You can also [download the landing artwork](./Brass-Ladle-Landing.webp) separately. Link your own restaurant and arena scenes in **Menu → Setup → Link scenes** at any time. No battle maps, actor data or compendiums are included.
 
 ## Playtest notes
 
