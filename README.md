@@ -49,7 +49,7 @@ You can also [download the landing artwork](./Brass-Ladle-Landing.webp) separate
 - All players sign before the arena is revealed. Sending one fighter still draws opponents for the full registered party.
 - The GM enters each award and chooses **Confirm & reveal**. The draft stays on the GM’s device. Keep secrets out of shared world settings.
 - If every entrant has been extracted during a finale, choose **Defeat**. The GM can still select a win in this version.
-- Review the provisional level 13 budget before using it. Show the house offer before the final vote. Check **Menu → House & sponsors** for new requests.
+- Review the provisional level 13 budget before using it. Show the house offer before the final vote. During combat, GMs can check **Menu → More tools → House & sponsors** for new requests. Players use **Menu → House & sponsors**.
 - Test round and critical listeners in your own world before using them in a live game. Resolve changes to HP and character sheets manually.
 
 [Release downloads](https://github.com/edakanari/brass-ladle-releases/releases) · [Module manifest](./module.json)
