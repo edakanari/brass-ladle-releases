@@ -2,7 +2,7 @@
   "id": "brass-ladle",
   "title": "The Brass Ladle · Extended",
   "description": "Run the party’s after-dinner show from a collapsible bottom bar. Register champions, seal a blind draw, run the pit and work the crowd from the seats of honour. Includes a GM monster checklist, 538 stories, sponsor choices, audience predictions, honours and optional sound cues.",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "authors": [
     {
       "name": "Eda"
@@ -10,7 +10,7 @@
   ],
   "compatibility": {
     "minimum": "14.370",
-    "verified": "14.370",
+    "verified": "14.371",
     "maximum": "14.999"
   },
   "relationships": {
@@ -19,7 +19,8 @@
         "id": "dnd5e",
         "type": "system",
         "compatibility": {
-          "minimum": "6.1.0"
+          "minimum": "6.1.0",
+          "verified": "6.1.2"
         }
       }
     ]
@@ -34,5 +35,5 @@
   ],
   "url": "https://github.com/edakanari/brass-ladle-releases",
   "manifest": "https://github.com/edakanari/brass-ladle-releases/releases/latest/download/module.json",
-  "download": "https://github.com/edakanari/brass-ladle-releases/releases/download/v1.3.3/brass-ladle.zip"
+  "download": "https://github.com/edakanari/brass-ladle-releases/releases/download/v1.3.4/brass-ladle.zip"
 }
