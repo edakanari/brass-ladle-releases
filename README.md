@@ -12,27 +12,26 @@ In **Add-on Modules → Install Module**, paste this address into **Manifest URL
 https://github.com/edakanari/brass-ladle-releases/releases/latest/download/module.json
 ```
 
-Version 1.3.4 targets Foundry VTT 14.371 and D&D 5e 6.1.2. Existing worlds on Foundry 14.370 and D&D 5e 6.1.0 or later remain supported on v14. In the world, open **Game Settings → Manage Modules**, tick **The Brass Ladle · Extended** and save. After the reload, click **Brass Ladle** near the top left to open the controls.
+Version 1.4.0 targets Foundry VTT 14.371 and D&D 5e 6.1.2. Existing worlds on Foundry 14.370 and D&D 5e 6.1.0 or later remain supported on v14. In the world, open **Game Settings → Manage Modules**, tick **The Brass Ladle · Extended** and save. After the reload, click **Brass Ladle** near the top left to open the controls.
 
 Everyone gets the button when they join. Closing the HUD brings the button back. The ladle icon folds the bottom bar down to the same label. **Alt + Shift + L** and `/ladle` are optional shortcuts.
 
-## At the table
+## Tonight’s game
 
-Follow the gold button to register, sign or take the next action. **Menu** holds the rest of the controls. For the full desk choose **Menu → Full board**, then **Back to HUD** to return.
+1. With the GM connected, open **Brass Ladle**. Use **Menu → Setup** for scene links, the world rehearsal and your monster sources. Existing worlds can keep their linked scenes. Choose the monster groups before locking the roster.
+2. Ask everyone to register. Lock the whole roster, take volunteers, then select the arena and optional **Double-Up** challenge. An ordinary pit stays plain unless you select the floor twist. All registered champions sign before anyone rolls. Send one fighter against six registered seats and the opposition is still built for six.
+3. Use **Menu → Roll tables** to send the chosen champion a button. The player can reopen a missed prompt there. Dice So Nice can show supported die sizes. The Ladle displays every result. The GM can also run the rolls.
+4. Between bouts, open **House & bar** before signing. Each tray holds three beneficial, two mixed and one troublesome drink. The GM can choose a glass or send a random draw. Serving a drink clears signatures.
+5. During a fight, **House & sponsors** offers one optional objective. One click rolls a D8 for the guest and a D10 for their challenge. The GM marks success before confirming a win. Use **The company → Sponsors** between evenings to edit guest names. Matching audience Actors can supply portraits. The module works without the audience macro.
+6. **Menu → Settle bout** lets the GM enter new gold per champion or use a suggestion. Only a confirmed award appears on player boards. Everyone votes, including Fallen Champions. A split can prompt one bribe. After it, only a unanimous vote continues the evening. Defeat costs the pot and preserves base pay.
 
-- GMs can open **Set terms** after the first registration. Expand **Encounter settings** for optional rules. **Criticals** covers all six critical hits and fumbles. Choose **Menu → Settle bout** to award the party.
-- Players can **Cheer** from the front row, use **My bout** in the pit and **Score** when a stumble is open. Choose **Menu → Crowd & votes** to nominate a star.
+## What changed
 
-## GM controls
+This version adds a searchable monster library, source groups, on-demand opponent preparation and player roll requests. The reviewed tables cover 153 floor effects, 140 independent Double-Up objectives, 156 critical hits, 151 fumbles, 100 drinks, 80 sponsor challenges, 30 bribes and 12 finales. The GM handles the audience freely. The Crowd Favour meter, front-row actions, House Interference and rare restaurant event rolls are retired.
 
-**Menu → Setup** stays beside **Full board**. Link scenes, check monsters, rehearse the world or open the restaurant here. **More tools** holds the seating plan, announcements and reference books.
+## Before play
 
-**Full board** shows one task at a time. Choose a section on the left, or use the **Section** list in compact view. Registration starts on **Champions**. Choose **Set terms** when the roster is ready.
-
-- **This round** shows the encounter, fighters and critical rolls. **Judge action** replaces **Next round** while a cheer awaits a ruling.
-- **Opponents & scene** holds scene activation, opponent preparation, fighters and tactics. **Front row** holds the crowd vote controls and Favour adjustments.
-- **Settle bout** opens the result choices. Enter the award and confirm before sharing it with players. **Ledger** keeps the activity log and bout history.
-- **Announcements** holds Tobin’s lines, the seating plan and sound cues. **Back to HUD** returns you to the bottom bar.
+Start a new evening when practical and back up an existing world before upgrading. Use the GM rehearsal to check scene links, current versions and combat hooks. Select the right edition before importing opponents. Plutonium and Dice So Nice are optional. Resolve damage, effects, death saves, drink benefits and objective success at the table. Use one source for critical effects. If your GM uses automatic Midi-QOL hooks, skip the manual roll for the same attack.
 
 ## Give the party a front row
 
@@ -43,13 +42,5 @@ modules/brass-ladle/assets/Brass-Ladle-Landing.webp
 ```
 
 You can also [download the landing artwork](./Brass-Ladle-Landing.webp) separately. Link your own restaurant and arena scenes in **Menu → Setup → Link scenes** at any time. No battle maps, actor data or compendiums are included.
-
-## Playtest notes
-
-- All players sign before the arena is revealed. Sending one fighter still draws opponents for the full registered party.
-- The GM enters each award and chooses **Confirm & reveal**. The draft stays on the GM’s device. Keep secrets out of shared world settings.
-- If every entrant has been extracted during a finale, choose **Defeat**. The GM can still select a win in this version.
-- Review the provisional level 13 budget before using it. Show the house offer before the final vote. During combat, GMs can check **Menu → More tools → House & sponsors** for new requests. Players use **Menu → House & sponsors**.
-- Test round and critical listeners in your own world before using them in a live game. Resolve changes to HP and character sheets manually.
 
 [Release downloads](https://github.com/edakanari/brass-ladle-releases/releases) · [Module manifest](./module.json)
