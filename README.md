@@ -1,46 +1,44 @@
 # The Brass Ladle
 
-![Six empty seats of honour facing a torchlit arena and the announcer’s balcony](./Brass-Ladle-Landing.webp)
+![The arena from the six seats of honour](./Brass-Ladle-Landing.webp)
 
-The party has the front row. Once the last plate is cleared, they’re the show.
+The Guild has the front row. After dinner, they’re the show.
 
-## Install in Foundry VTT
+## Install or update
 
-In **Add-on Modules → Install Module**, paste this address into **Manifest URL** and choose **Install**.
+**The Brass Ladle · Roll Tables 1.5.0** targets Foundry VTT 14.371 and D&D 5e 6.1.2. Back up your world before upgrading. Use **Update** for an existing installation. For a new installation, paste this address into **Add-on Modules → Install Module → Manifest URL**.
 
 ```text
 https://github.com/edakanari/brass-ladle-releases/releases/latest/download/module.json
 ```
 
-Version 1.4.0 targets Foundry VTT 14.371 and D&D 5e 6.1.2. Existing worlds on Foundry 14.370 and D&D 5e 6.1.0 or later remain supported on v14. In the world, open **Game Settings → Manage Modules**, tick **The Brass Ladle · Extended** and save. After the reload, click **Brass Ladle** near the top left to open the controls.
+In your world, enable **The Brass Ladle · Roll Tables** under **Manage Modules**. After reload, click **Brass Ladle** near the lower left or type `/ladle`. The separate 1.5.0 standalone world already has the controls built in. Leave this add-on disabled there.
 
-Everyone gets the button when they join. Closing the HUD brings the button back. The ladle icon folds the bottom bar down to the same label. **Alt + Shift + L** and `/ladle` are optional shortcuts.
+## Run a bout
 
-## Tonight’s game
+1. The GM chooses the arena, average party level and full party size. Choose **Mixed**, **Magic-heavy** or **Melee-heavy** for the party. The full party sets the budget, even when only one champion steps in.
+2. Ask a player to **Roll encounter**. Their D100 appears in chat. The GM receives the roster, opening move and XP in a separate card. Use **Share intro** to reveal the story. For physical dice, open **Use a player’s number or browse**.
+3. Roll a floor effect if you want one. Players can also roll a **Double-Up** or **Pick a challenge**. Choose **One fighter** for a solo bout.
+4. The GM can activate a matching scene and **Prepare opponents**. Check the edition and confirm any imports or hidden placements. Use your own books or Actor packs for additional monsters.
+5. In **Bar & gold**, post the six drink names, mark each glass served and reveal effects when ready. Track the pot per champion. **Lose pot** protects base pay. Review the payout before posting it.
+6. **Other rolls** has critical hits, fumbles, sponsors, bribes and finales. Resolve effects on character sheets. Skip the manual roll if another module already handles it.
 
-1. With the GM connected, open **Brass Ladle**. Use **Menu → Setup** for scene links, the world rehearsal and your monster sources. Existing worlds can keep their linked scenes. Choose the monster groups before locking the roster.
-2. Ask everyone to register. Lock the whole roster, take volunteers, then select the arena and optional **Double-Up** challenge. An ordinary pit stays plain unless you select the floor twist. All registered champions sign before anyone rolls. Send one fighter against six registered seats and the opposition is still built for six.
-3. Use **Menu → Roll tables** to send the chosen champion a button. The player can reopen a missed prompt there. Dice So Nice can show supported die sizes. The Ladle displays every result. The GM can also run the rolls.
-4. Between bouts, open **House & bar** before signing. Each tray holds three beneficial, two mixed and one troublesome drink. The GM can choose a glass or send a random draw. Serving a drink clears signatures.
-5. During a fight, **House & sponsors** offers one optional objective. One click rolls a D8 for the guest and a D10 for their challenge. The GM marks success before confirming a win. Use **The company → Sponsors** between evenings to edit guest names. Matching audience Actors can supply portraits. The module works without the audience macro.
-6. **Menu → Settle bout** lets the GM enter new gold per champion or use a suggestion. Only a confirmed award appears on player boards. Everyone votes, including Fallen Champions. A split can prompt one bribe. After it, only a unanimous vote continues the evening. Defeat costs the pot and preserves base pay.
+The new panel skips registration, signatures and crowd prompts. It leaves the previous board untouched. The tray and gold are saved in the GM’s browser. Start a new evening or note the old pot before switching.
 
-## What changed
+## Optional hotbar macro
 
-This version adds a searchable monster library, source groups, on-demand opponent preparation and player roll requests. The reviewed tables cover 153 floor effects, 140 independent Double-Up objectives, 156 critical hits, 151 fumbles, 100 drinks, 80 sponsor challenges, 30 bribes and 12 finales. The GM handles the audience freely. The Crowd Favour meter, front-row actions, House Interference and rare restaurant event rolls are retired.
+Create a **Script** macro with this command to open the same layout. Players get the player controls.
 
-## Before play
-
-Start a new evening when practical and back up an existing world before upgrading. Use the GM rehearsal to check scene links, current versions and combat hooks. Select the right edition before importing opponents. Plutonium and Dice So Nice are optional. Resolve damage, effects, death saves, drink benefits and objective success at the table. Use one source for critical effects. If your GM uses automatic Midi-QOL hooks, skip the manual roll for the same attack.
-
-## Give the party a front row
-
-Create a gridless scene with token vision off. Choose the included image for the background.
-
-```text
-modules/brass-ladle/assets/Brass-Ladle-Landing.webp
+```js
+globalThis.BrassLadle.open()
 ```
 
-You can also [download the landing artwork](./Brass-Ladle-Landing.webp) separately. Link your own restaurant and arena scenes in **Menu → Setup → Link scenes** at any time. No battle maps, actor data or compendiums are included.
+GMs can open the drinks directly with `globalThis.BrassLadle.open("bar")`.
 
-[Release downloads](https://github.com/edakanari/brass-ladle-releases/releases) · [Module manifest](./module.json)
+## What’s included
+
+The add-on supplies player and GM panels with 100 themed rolls per rank in each of 11 arenas. Creature line-ups can recur. Scene names should match the arena selector. **Original** also accepts **The Opulent Pit**, and **Eldrich** also accepts **Eldritch**. Maps, NPCs and native world tables are separate.
+
+The published installer keeps the landing image at `modules/brass-ladle/assets/Brass-Ladle-Landing.webp` for existing scenes.
+
+[Release downloads](https://github.com/edakanari/brass-ladle-releases/releases) · [Previous installer](https://github.com/edakanari/brass-ladle-releases/releases/tag/v1.4.0)
